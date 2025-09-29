@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32">
+  <g fill="none" stroke="#8B9A7A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Tree trunk -->
+    <path d="M16 28V18"/>
+    
+    <!-- Main branches -->
+    <path d="M16 18C12 16 8 14 6 10"/>
+    <path d="M16 18C20 16 24 14 26 10"/>
+    <path d="M16 18C14 14 12 10 10 6"/>
+    <path d="M16 18C18 14 20 10 22 6"/>
+    
+    <!-- Growth leaves/nodes -->
+    <circle cx="6" cy="10" r="1.5" fill="#8B9A7A"/>
+    <circle cx="26" cy="10" r="1.5" fill="#8B9A7A"/>
+    <circle cx="10" cy="6" r="1.5" fill="#8B9A7A"/>
+    <circle cx="22" cy="6" r="1.5" fill="#8B9A7A"/>
+    
+    <!-- Additional small growth points -->
+    <circle cx="12" cy="12" r="1" fill="#8B9A7A"/>
+    <circle cx="20" cy="12" r="1" fill="#8B9A7A"/>
+    <circle cx="14" cy="8" r="1" fill="#8B9A7A"/>
+    <circle cx="18" cy="8" r="1" fill="#8B9A7A"/>
+    
+    <!-- Root indication -->
+    <path d="M14 28C14 30 12 30 12 28"/>
+    <path d="M18 28C18 30 20 30 20 28"/>
+  </g>
+</svg>

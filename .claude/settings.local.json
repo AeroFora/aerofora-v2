@@ -1,0 +1,28 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mkdir:*)",
+      "Bash(npm install:*)",
+      "Bash(echo $APPDATA)",
+      "Bash(claude mcp)",
+      "Bash(claude mcp:*)",
+      "Bash(npm root:*)",
+      "Bash(POSTGRES_CONNECTION_STRING=\"postgresql://postgres.huyhjzhdgqdaqnxvbeiu:fM4$TwdgLbkQm23@aws-1-us-east-2.pooler.supabase.com:5432/postgres\" npx @modelcontextprotocol/server-postgres --version)",
+      "Bash(npx @modelcontextprotocol/server-postgres:*)",
+      "Bash(set POSTGRES_CONNECTION_STRING=postgresql://postgres.huyhjzhdgqdaqnxvbeiu:S_Roscoe2952%21%21@aws-1-us-east-2.pooler.supabase.com:5432/postgres)",
+      "Bash(node:*)",
+      "Bash(rm:*)",
+      "Bash(npm view:*)",
+      "Bash(npm search:*)",
+      "Bash(cp:*)",
+      "Bash(npm run dev:*)",
+      "Bash(git init:*)",
+      "mcp__github__fork_repository",
+      "mcp__github__search_repositories",
+      "mcp__github__create_repository",
+      "Bash(git remote add:*)",
+      "Bash(git add:*)"
+    ],
+    "deny": []
+  }
+}

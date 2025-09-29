@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32">
+  <g fill="none" stroke="#B8896B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Rising sun with rays -->
+    <circle cx="16" cy="18" r="6"/>
+    <!-- Sun rays -->
+    <path d="M16 4v4M24.24 7.76l-2.83 2.83M28 16h-4M24.24 24.24l-2.83-2.83M16 28v-4M7.76 24.24l2.83-2.83M4 16h4M7.76 7.76l2.83 2.83"/>
+    <!-- Horizon line -->
+    <path d="M6 18h20" stroke-width="1.5"/>
+  </g>
+</svg>

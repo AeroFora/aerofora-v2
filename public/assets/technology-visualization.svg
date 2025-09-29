@@ -1,0 +1,31 @@
+<svg width="640" height="480" viewBox="0 0 640 480" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Technology with intention visualization -->
+  <rect width="640" height="480" fill="#F8F7F4"/>
+  
+  <!-- Layered technology circles -->
+  <circle cx="320" cy="240" r="120" stroke="#E5E3DE" stroke-width="2" fill="none" opacity="0.5"/>
+  <circle cx="320" cy="240" r="90" stroke="#B8896B" stroke-width="2" fill="none" opacity="0.4"/>
+  <circle cx="320" cy="240" r="60" stroke="#8B9A7A" stroke-width="2" fill="none" opacity="0.5"/>
+  <circle cx="320" cy="240" r="30" fill="#B8896B" opacity="0.3"/>
+  
+  <!-- Connection nodes -->
+  <circle cx="320" cy="120" r="8" fill="#B8896B"/>
+  <circle cx="440" cy="240" r="8" fill="#8B9A7A"/>
+  <circle cx="320" cy="360" r="8" fill="#B8896B"/>
+  <circle cx="200" cy="240" r="8" fill="#8B9A7A"/>
+  
+  <!-- Elegant connection paths -->
+  <path d="M320 150 Q380 180 410 240" stroke="#B8896B" stroke-width="1" fill="none" opacity="0.4"/>
+  <path d="M410 240 Q380 300 320 330" stroke="#8B9A7A" stroke-width="1" fill="none" opacity="0.4"/>
+  <path d="M320 330 Q260 300 230 240" stroke="#B8896B" stroke-width="1" fill="none" opacity="0.4"/>
+  <path d="M230 240 Q260 180 320 150" stroke="#8B9A7A" stroke-width="1" fill="none" opacity="0.4"/>
+  
+  <!-- Grid pattern for tech feel -->
+  <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+    <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#E5E3DE" stroke-width="0.5" opacity="0.3"/>
+  </pattern>
+  <rect width="640" height="480" fill="url(#grid)"/>
+  
+  <!-- Text placeholder -->
+  <text x="320" y="420" text-anchor="middle" fill="#757575" font-family="Arial" font-size="14">Technology Visualization</text>
+</svg>
